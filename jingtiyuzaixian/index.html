@@ -1,0 +1,899 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鲸体育在线直播免费观看_高清体育赛事直播平台_鲸体育在线观看指南</title>
+<meta name="description" content="鲸体育在线直播免费观看，提供篮球、足球、网球等高清体育赛事直播，多路信号稳定流畅，支持手机电脑免费观看与赛程回放，尽在鲸体育在线直播。">
+<meta name="keywords" content="鲸体育在线直播免费观看,鲸体育直播,高清体育赛事直播">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f6f8f;
+  --brand-deep:#0a4f66;
+  --brand-light:#c9ecf5;
+  --accent:#f2a33c;
+  --accent-deep:#d9871f;
+  --ink:#152a33;
+  --ink-soft:#3f5a64;
+  --line:#dbe7ec;
+  --bg:#f4f9fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,111,143,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent-deep);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.4vw,2.4rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand-deep)}
+h3{font-size:clamp(1.08rem,1.8vw,1.25rem);color:var(--ink)}
+p{margin:0 0 1em;color:var(--ink-soft)}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px}
+.logo{
+  display:flex;align-items:center;gap:10px;
+  font-weight:800;font-size:1.18rem;color:var(--brand-deep);
+  letter-spacing:.5px;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;font-weight:800;
+}
+.nav-links{display:flex;align-items:center;gap:6px;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:8px 12px;border-radius:10px;font-size:.94rem;
+  color:var(--ink-soft);font-weight:600;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-light);color:var(--brand-deep);text-decoration:none}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:40px;cursor:pointer;padding:0;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-deep);margin:4px auto;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.nav-cta{
+  background:var(--brand);color:#fff;padding:9px 18px;border-radius:999px;
+  font-weight:700;font-size:.92rem;white-space:nowrap;
+}
+.nav-cta:hover,.nav-cta:focus-visible{background:var(--brand-deep);color:#fff;text-decoration:none}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(10,79,102,.95) 0%,rgba(15,111,143,.86) 55%,rgba(15,111,143,.55) 100%),
+    url("https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:64px 0 56px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero h1{color:#fff;margin-bottom:.35em}
+.hero p{color:#e3f4f9;font-size:1.02rem;max-width:44em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 26px;padding:0;list-style:none}
+.hero-tags li{
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:6px 14px;border-radius:999px;font-size:.88rem;color:#f2fbfd;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 26px;border-radius:999px;font-weight:700;font-size:.98rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#2a1a04}
+.btn-primary:hover,.btn-primary:focus-visible{background:#ffb857;color:#2a1a04;text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(242,163,60,.35)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);
+  border-radius:20px;padding:22px;backdrop-filter:blur(6px);
+}
+.hero-card h3{color:#fff;font-size:1.02rem;margin-bottom:14px}
+.live-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.live-list li{
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+  background:rgba(255,255,255,.12);border-radius:12px;padding:10px 14px;font-size:.9rem;color:#eefafd;
+}
+.dot-live{
+  display:inline-flex;align-items:center;gap:6px;font-size:.76rem;font-weight:700;
+  background:#ff5b5b;color:#fff;padding:2px 9px;border-radius:999px;
+}
+.dot-live::before{content:"";width:6px;height:6px;border-radius:50%;background:#fff;animation:blink 1.2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+
+/* 通用 section */
+section{padding:56px 0}
+.section-head{max-width:760px;margin-bottom:28px}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:1.5px;
+  color:var(--brand);background:var(--brand-light);padding:4px 12px;border-radius:999px;margin-bottom:12px;
+}
+.divider{height:1px;background:var(--line);border:0;margin:0}
+
+/* 数据条 */
+.stats{background:#fff;border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:34px 0;text-align:center}
+.stat b{display:block;font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand-deep);font-weight:800}
+.stat span{font-size:.88rem;color:var(--ink-soft)}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);border-color:var(--brand);box-shadow:0 16px 34px rgba(15,111,143,.16)}
+.card h3{margin-bottom:8px}
+.card p{font-size:.94rem;margin-bottom:0}
+.card-icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-deep);font-weight:800;font-size:1.1rem;margin-bottom:14px;
+}
+
+/* 赛事筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:8px 18px;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.schedule{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.match{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;
+  display:flex;justify-content:space-between;align-items:center;gap:16px;transition:.2s;
+}
+.match:hover{border-color:var(--brand);box-shadow:var(--shadow)}
+.match-meta{font-size:.8rem;color:var(--ink-soft);margin-bottom:4px;letter-spacing:.5px}
+.match-title{font-weight:700;color:var(--ink);font-size:.98rem}
+.match-side{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.badge{
+  font-size:.74rem;font-weight:700;padding:3px 10px;border-radius:999px;
+  background:var(--brand-light);color:var(--brand-deep);white-space:nowrap;
+}
+.badge.hot{background:#ffe8cc;color:#a35b05}
+.empty-tip{display:none;padding:20px;background:#fff;border:1px dashed var(--line);border-radius:14px;color:var(--ink-soft);text-align:center}
+
+/* 图片内容块 */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.feature-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.feature-img img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s ease}
+.feature-img:hover img{transform:scale(1.04)}
+.checklist{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+.checklist li{position:relative;padding-left:30px;color:var(--ink-soft);font-size:.95rem}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:.72rem;display:grid;place-items:center;font-weight:700;
+}
+
+/* 指南步骤 */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;
+  counter-increment:step;position:relative;
+}
+.step::before{
+  content:counter(step,decimal-leading-zero);
+  font-size:1.6rem;font-weight:800;color:var(--brand-light);
+  display:block;margin-bottom:8px;letter-spacing:1px;
+}
+.step h3{font-size:1rem}
+.step p{font-size:.9rem;margin:0}
+
+/* 互动卡片 */
+.engage{background:linear-gradient(160deg,#eaf6fa 0%,#f4f9fb 100%)}
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;box-shadow:var(--shadow);
+}
+.post-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.avatar{
+  width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-weight:800;flex:0 0 auto;
+}
+.post-author{font-weight:700;font-size:.95rem}
+.post-date{font-size:.8rem;color:var(--ink-soft)}
+.post p{font-size:.95rem}
+.post-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+.act{
+  display:inline-flex;align-items:center;gap:6px;background:#f0f7fa;border:1px solid transparent;
+  color:var(--ink-soft);padding:7px 15px;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;transition:.18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act[data-on="true"]{background:var(--brand);color:#fff}
+.act[data-on="true"]:hover{color:#fff}
+.comment-box{display:none;margin-top:14px;padding-top:14px;border-top:1px dashed var(--line);font-size:.9rem;color:var(--ink-soft)}
+.comment-box.open{display:block}
+.comment-box p{background:#f4f9fb;border-radius:10px;padding:10px 14px;font-size:.88rem;margin-bottom:8px}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:18px 22px;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+.faq-q .sign{color:var(--brand);font-size:1.3rem;transition:transform .2s;flex:0 0 auto}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 22px 18px;font-size:.94rem;color:var(--ink-soft)}
+.faq-a.open{display:block}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:12px 24px;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 12px 28px rgba(0,0,0,.24);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(15,111,143,.35);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* 页脚 */
+.site-footer{background:var(--brand-deep);color:#cfe9f1;padding:48px 0 24px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;margin-bottom:30px}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 14px}
+.site-footer p{color:#bfe0ea;font-size:.9rem;margin:0 0 10px}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.site-footer ul a{color:#cfe9f1;font-size:.9rem}
+.site-footer ul a:hover,.site-footer ul a:focus-visible{color:var(--accent);text-decoration:none}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.18);padding-top:20px;font-size:.84rem;color:#a9cfdb;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:52px 0 46px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:4px;
+    background:#fff;border-bottom:1px solid var(--line);padding:12px 16px 18px;box-shadow:0 18px 30px rgba(15,111,143,.12);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:11px 14px}
+  .nav-cta{display:none}
+  section{padding:44px 0}
+  .grid-3,.grid-2,.schedule,.feature{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .match{flex-direction:column;align-items:flex-start}
+  .match-side{flex-direction:row;align-items:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="鲸体育在线直播免费观看 首页">
+      <span class="logo-mark" aria-hidden="true">鲸</span>
+      <span>鲸体育在线直播免费观看</span>
+    </a>
+    <nav aria-label="主导航">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#live">热门直播</a></li>
+        <li><a href="#schedule">赛程中心</a></li>
+        <li><a href="#features">观看优势</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#community">社区点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#live">立即观看</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="hero-title">鲸体育在线直播免费观看，高清赛事随时开场</h1>
+        <p>鲸体育在线直播免费观看汇聚篮球、足球、网球、综合格斗等热门项目，多路信号并发，画质清晰流畅。打开网页即可进入鲸体育直播赛场，无需复杂设置，手机与电脑同步观看，让每一场比赛都不错过。</p>
+        <ul class="hero-tags">
+          <li>高清画质</li>
+          <li>多路信号</li>
+          <li>数据同步</li>
+          <li>赛程回放</li>
+          <li>免安装</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#live">进入直播大厅</a>
+          <a class="btn btn-ghost" href="#schedule">查看今日赛程</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="正在直播的赛事">
+        <h3>当前热门直播</h3>
+        <ul class="live-list">
+          <li><span>城市篮球联赛 · 半决赛</span><span class="dot-live">直播中</span></li>
+          <li><span>洲际足球冠军杯 · 小组赛</span><span class="dot-live">直播中</span></li>
+          <li><span>网球大师系列赛 · 八强战</span><span class="dot-live">直播中</span></li>
+          <li><span>自由搏击之夜 · 主赛</span><span class="badge">10 分钟后</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section class="stats" aria-label="平台数据概览">
+    <div class="container stats-grid">
+      <div class="stat"><b>1200+</b><span>年度赛事场次</span></div>
+      <div class="stat"><b>24 小时</b><span>不间断直播值守</span></div>
+      <div class="stat"><b>6 路</b><span>单场并发信号</span></div>
+      <div class="stat"><b>98.6%</b><span>播放连接成功率</span></div>
+    </div>
+  </section>
+
+  <!-- 平台介绍 -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">关于鲸体育</span>
+        <h2 id="about-title">一个专注于赛事直播的观看入口</h2>
+        <p>鲸体育在线直播免费观看以赛事为核心，将赛程、直播信号、实时数据与赛后回放整合在同一个页面里。无论是关注主流联赛的老球迷，还是临时想看一场焦点战的新观众，都能在鲸体育直播中快速找到想看的比赛。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">播</div>
+          <h3>多项目直播覆盖</h3>
+          <p>篮球、足球、网球、排球、综合格斗等项目持续更新，直播与赛程同步展示，让鲸体育在线直播免费观看成为日常观赛的固定入口。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">稳</div>
+          <h3>稳定流畅的播放体验</h3>
+          <p>多路信号自动切换与断流重连机制，帮助鲸体育直播在高峰时段保持稳定，高清画面与流畅播放兼顾，减少等待与卡顿。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">数</div>
+          <h3>实时数据同步</h3>
+          <p>比分、节次、技术统计与关键事件随直播同步更新，鲸体育在线直播免费观看让画面与数据互相印证，观赛判断更加清晰。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- 热门直播 + 筛选 -->
+  <section id="live" aria-labelledby="live-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">直播大厅</span>
+        <h2 id="live-title">热门直播场次一览</h2>
+        <p>按项目筛选想看的比赛，点击筛选按钮即可在当前列表中快速定位。鲸体育在线直播免费观看的直播场次随时间滚动更新，所有条目都能直接进入对应赛事页面。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="按项目筛选直播">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="篮球" aria-pressed="false">篮球</button>
+        <button class="chip" data-filter="足球" aria-pressed="false">足球</button>
+        <button class="chip" data-filter="网球" aria-pressed="false">网球</button>
+        <button class="chip" data-filter="格斗" aria-pressed="false">格斗</button>
+      </div>
+      <div class="schedule" id="liveGrid">
+        <article class="match" data-cat="篮球">
+          <div>
+            <div class="match-meta">12-03 19:35 · 城市篮球联赛</div>
+            <div class="match-title">海湾蓝鲸 vs 北岸猎鹰 · 半决赛 G2</div>
+          </div>
+          <div class="match-side"><span class="badge hot">热点场次</span><span class="badge">高清直播</span></div>
+        </article>
+        <article class="match" data-cat="足球">
+          <div>
+            <div class="match-meta">12-03 20:00 · 洲际足球冠军杯</div>
+            <div class="match-title">临港联队 vs 北岭竞技 · 小组赛第 4 轮</div>
+          </div>
+          <div class="match-side"><span class="badge hot">积分关键战</span><span class="badge">多路信号</span></div>
+        </article>
+        <article class="match" data-cat="网球">
+          <div>
+            <div class="match-meta">12-03 20:30 · 网球大师系列赛</div>
+            <div class="match-title">林知远 vs 阿尔贝托 · 男单八强</div>
+          </div>
+          <div class="match-side"><span class="badge">高清直播</span></div>
+        </article>
+        <article class="match" data-cat="格斗">
+          <div>
+            <div class="match-meta">12-03 21:00 · 自由搏击之夜</div>
+            <div class="match-title">海浪拳馆主赛 · 中量级对决</div>
+          </div>
+          <div class="match-side"><span class="badge hot">主赛推荐</span><span class="badge">赛前预热</span></div>
+        </article>
+        <article class="match" data-cat="篮球">
+          <div>
+            <div class="match-meta">12-04 10:30 · 职业篮球常规赛</div>
+            <div class="match-title">西城风暴 vs 东港星辰 · 常规赛第 18 轮</div>
+          </div>
+          <div class="match-side"><span class="badge">预约提醒</span></div>
+        </article>
+        <article class="match" data-cat="足球">
+          <div>
+            <div class="match-meta">12-04 22:15 · 欧洲足球联赛</div>
+            <div class="match-title">银湾港人 vs 山谷竞技 · 联赛第 15 轮</div>
+          </div>
+          <div class="match-side"><span class="badge">赛程已更新</span></div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前筛选条件下暂时没有直播场次，切换项目可查看其他比赛。</p>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- 观看优势（图文） -->
+  <section id="features" aria-labelledby="features-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观看优势</span>
+        <h2 id="features-title">为什么选择鲸体育在线直播免费观看</h2>
+        <p>从画面到数据，从开赛到回放，鲸体育直播把观看链路做得更短，让球迷把注意力留给比赛本身。</p>
+      </div>
+      <div class="feature" style="margin-bottom:40px">
+        <div class="feature-img">
+          <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=900&q=70" alt="鲸体育在线直播免费观看的篮球赛事高清直播画面" loading="lazy" width="900" height="563">
+        </div>
+        <div>
+          <h3>画面清晰，关键时刻不模糊</h3>
+          <p>鲸体育在线直播免费观看提供多档清晰度选择，画面在网络波动时自动降档并快速恢复，保证突破、投篮、射门等关键动作看得清楚。页面内的播放器支持全屏与画中画，边看边处理其他事务也不耽误。</p>
+          <ul class="checklist">
+            <li>多档清晰度一键切换，适配移动网络与宽带环境</li>
+            <li>自动重连机制，减少中途断流带来的观赛中断</li>
+            <li>关键回合支持回看，精彩瞬间不怕错过</li>
+          </ul>
+        </div>
+      </div>
+      <div class="feature">
+        <div class="feature-img" style="order:2">
+          <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=900&q=70" alt="鲸体育直播足球赛事现场与实时比分数据同步展示" loading="lazy" width="900" height="563">
+        </div>
+        <div style="order:1">
+          <h3>数据与画面同步，判断更专业</h3>
+          <p>鲸体育直播在直播画面旁同步呈现控球率、命中率、跑动距离等技术统计，帮助观众理解场上局势变化。赛后自动归档数据，方便回看比赛时对照关键节点，复盘一场比赛的走势。</p>
+          <ul class="checklist">
+            <li>实时比分与技术统计持续更新</li>
+            <li>赛程、阵容与伤停信息集中展示</li>
+            <li>赛后回放与数据归档便于复盘</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- 赛程中心 -->
+  <section id="schedule" aria-labelledby="schedule-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">赛程中心</span>
+        <h2 id="schedule-title">近期重点赛程安排</h2>
+        <p>鲸体育在线直播免费观看的赛程中心按日期整理焦点赛事，提前了解开赛时间，合理安排观赛计划。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>12 月 3 日 · 今夜焦点</h3>
+          <p>城市篮球联赛半决赛第二场打响，海湾蓝鲸主场迎战北岸猎鹰。洲际足球冠军杯小组赛同日进行，临港联队需要一场胜利稳固出线位置。鲸体育直播将在赛前 30 分钟开启预热直播。</p>
+        </article>
+        <article class="card">
+          <h3>12 月 4 日 · 跨时段赛事</h3>
+          <p>上午职业篮球常规赛继续，西城风暴客场挑战东港星辰；晚间欧洲足球联赛进入第 15 轮，银湾港人主场对阵山谷竞技。鲸体育在线直播免费观看提供全程直播入口。</p>
+        </article>
+        <article class="card">
+          <h3>12 月 5 日 · 网球与格斗</h3>
+          <p>网球大师系列赛进入四强争夺，林知远将迎战赛会头号种子。自由搏击之夜次级赛事同日开打，多场排位赛接连上演，鲸体育直播持续跟进赛况。</p>
+        </article>
+        <article class="card">
+          <h3>12 月 6 日 · 周末观赛指南</h3>
+          <p>周末赛程密集，篮球、足球、网球三项赛事时间交错。建议提前在赛程中心标记关注的比赛，鲸体育在线直播免费观看会在开赛前给出提醒提示，避免错过开场。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- 观看指南 -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观看指南</span>
+        <h2 id="guide-title">四步进入鲸体育在线直播</h2>
+        <p>第一次使用鲸体育在线直播免费观看的观众，可以按照下面的步骤快速开始，整个过程不需要安装额外的软件。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>打开页面</h3>
+          <p>在手机或电脑浏览器中打开鲸体育在线直播免费观看页面，首页会展示当前正在进行的直播与近期赛程。</p>
+        </article>
+        <article class="step">
+          <h3>选择项目</h3>
+          <p>通过直播大厅的项目筛选快速定位篮球、足球、网球或格斗赛事，找到想看的比赛条目。</p>
+        </article>
+        <article class="step">
+          <h3>进入直播间</h3>
+          <p>点击对应场次进入播放页面，根据网络情况选择合适的清晰度，鲸体育直播会自动开始加载信号。</p>
+        </article>
+        <article class="step">
+          <h3>收藏与回看</h3>
+          <p>把常看的项目或球队加入收藏，赛后通过回放入口重温关键回合，形成自己的观赛节奏。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- 社区点评 + 互动 -->
+  <section id="community" class="engage" aria-labelledby="community-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">社区点评</span>
+        <h2 id="community-title">球迷眼中的鲸体育直播</h2>
+        <p>来自不同项目的观众分享了他们的观赛体验。点击点赞、收藏、评论或复制链接，可以看到对应的状态变化。</p>
+      </div>
+      <div class="grid-2">
+
+        <article class="post">
+          <div class="post-head">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div>
+              <div class="post-author">陈远征</div>
+              <div class="post-date">12 月 1 日 · 篮球观赛笔记</div>
+            </div>
+          </div>
+          <p>半决赛第二场的节奏非常快，鲸体育在线直播免费观看的画面切换很及时，回防和快攻都能跟上。数据面板把两队命中率放在一起看，第四节谁手感下滑一目了然。</p>
+          <div class="post-actions">
+            <button class="act" data-like aria-pressed="false"><span>赞</span> <b class="like-num">128</b></button>
+            <button class="act" data-fav aria-pressed="false">收藏</button>
+            <button class="act" data-comment aria-expanded="false">评论</button>
+            <button class="act" data-copy>复制链接</button>
+          </div>
+          <div class="comment-box">
+            <p>回复：确实，第四节那波连续得分回放我看了三遍。</p>
+            <p>回复：鲸体育直播的多路信号在高强度对抗时也不掉帧。</p>
+          </div>
+        </article>
+
+        <article class="post">
+          <div class="post-head">
+            <div class="avatar" aria-hidden="true">罗</div>
+            <div>
+              <div class="post-author">罗晚晴</div>
+              <div class="post-date">12 月 2 日 · 足球观赛记录</div>
+            </div>
+          </div>
+          <p>小组赛第四轮是出线关键战，赛前在赛程中心看到了双方近期战绩，观赛时更有代入感。鲸体育在线直播免费观看的直播延迟控制得不错，进球后数据几乎同时更新。</p>
+          <div class="post-actions">
+            <button class="act" data-like aria-pressed="false"><span>赞</span> <b class="like-num">96</b></button>
+            <button class="act" data-fav aria-pressed="false">收藏</button>
+            <button class="act" data-comment aria-expanded="false">评论</button>
+            <button class="act" data-copy>复制链接</button>
+          </div>
+          <div class="comment-box">
+            <p>回复：赛前预热直播信息量很大，阵容变化讲得清楚。</p>
+            <p>回复：回放功能对上班族很友好，晚上补看全场。</p>
+          </div>
+        </article>
+
+        <article class="post">
+          <div class="post-head">
+            <div class="avatar" aria-hidden="true">苏</div>
+            <div>
+              <div class="post-author">苏泽宇</div>
+              <div class="post-date">12 月 2 日 · 网球观赛点评</div>
+            </div>
+          </div>
+          <p>网球八强战的回合很长，鲸体育直播的清晰度选项在移动网络下很实用，切到中档画质后播放明显更稳，关键分依然看得清球路。</p>
+          <div class="post-actions">
+            <button class="act" data-like aria-pressed="false"><span>赞</span> <b class="like-num">74</b></button>
+            <button class="act" data-fav aria-pressed="false">收藏</button>
+            <button class="act" data-comment aria-expanded="false">评论</button>
+            <button class="act" data-copy>复制链接</button>
+          </div>
+          <div class="comment-box">
+            <p>回复：室内球场画质确实考验码率，这一点处理得不错。</p>
+          </div>
+        </article>
+
+        <article class="post">
+          <div class="post-head">
+            <div class="avatar" aria-hidden="true">何</div>
+            <div>
+              <div class="post-author">何映秋</div>
+              <div class="post-date">12 月 3 日 · 综合体验</div>
+            </div>
+          </div>
+          <p>习惯睡前看一下当天有哪些比赛，鲸体育在线直播免费观看的赛程中心把项目和时间都列得很清楚。收藏功能可以把自己追的项目放在一起，省去重复查找。</p>
+          <div class="post-actions">
+            <button class="act" data-like aria-pressed="false"><span>赞</span> <b class="like-num">152</b></button>
+            <button class="act" data-fav aria-pressed="false">收藏</button>
+            <button class="act" data-comment aria-expanded="false">评论</button>
+            <button class="act" data-copy>复制链接</button>
+          </div>
+          <div class="comment-box">
+            <p>回复：赛程提醒如果能再提前一点就更完美了。</p>
+            <p>回复：同感，收藏夹整理之后找比赛快很多。</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- 常见问题 -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于鲸体育在线直播免费观看的疑问</h2>
+        <p>整理了观众最常提出的问题，点击标题即可展开查看回答。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">鲸体育在线直播免费观看需要注册账号吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">浏览赛程和进入直播大厅无需注册即可完成，收藏、评论等互动功能建议登录后使用，以便在不同设备上同步自己的关注列表与观赛记录。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">手机观看鲸体育直播卡顿怎么办？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">可以先在播放器中把清晰度切换到中档，并确认网络环境稳定。如果仍然卡顿，尝试关闭后台占用带宽的应用，或在 Wi-Fi 与移动网络之间切换后重新进入直播间。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">错过的比赛还能回看吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">多数重点赛事在直播结束后会提供回放入口，赛程中心与对应赛事页面都能找到。回放同样支持清晰度切换，方便在不同网络环境下观看。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">直播场次和开赛时间会临时调整吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">赛事组织方可能因场地、天气或转播安排调整时间，鲸体育在线直播免费观看会尽量同步更新赛程信息。建议在开赛前再次查看赛程中心，确认最新时间。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何第一时间知道关注的比赛开始？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">把常看的项目或球队加入收藏后，相关场次会在直播大厅优先展示。开赛前页面会给出提醒提示，配合赛程中心的时间表使用，基本不会错过焦点战。</div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>鲸体育在线直播免费观看</h4>
+        <p>专注体育赛事直播的观看入口，覆盖篮球、足球、网球与格斗项目，提供赛程、直播、数据与回放的完整观赛体验。</p>
+        <p>鲸体育直播 · 让每一场比赛都值得期待。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#live">热门直播</a></li>
+          <li><a href="#schedule">赛程中心</a></li>
+          <li><a href="#features">观看优势</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门项目</h4>
+        <ul>
+          <li><a href="#live">篮球赛事直播</a></li>
+          <li><a href="#live">足球赛事直播</a></li>
+          <li><a href="#live">网球赛事直播</a></li>
+          <li><a href="#live">格斗赛事直播</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#community">社区点评</a></li>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 鲸体育在线直播免费观看 · 赛事信息以实际播出为准</span>
+      <span>本站内容仅用于赛事信息展示与观赛指引</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "鲸体育在线直播免费观看",
+  "url": "https://www.example.com/",
+  "description": "鲸体育在线直播免费观看，提供篮球、足球、网球等高清体育赛事直播，多路信号稳定流畅，支持手机电脑免费观看与赛程回放。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "鲸体育在线直播免费观看",
+    "description": "专注体育赛事直播的观看入口，覆盖多项目赛事直播、赛程与回放。"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && navLinks.classList.contains('open')){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 直播筛选
+  var chips = document.querySelectorAll('.chip');
+  var matches = document.querySelectorAll('#liveGrid .match');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      matches.forEach(function(m){
+        var show = (f === 'all' || m.getAttribute('data-cat') === f);
+        m.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var on = btn.getAttribute('data-on') === 'true';
+      var n = parseInt(numEl.textContent, 10);
+      numEl.textContent = on ? (n - 1) : (n + 1);
+      btn.setAttribute('data-on', on ? 'false' : 'true');
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      showToast(on ? '已取消点赞' : '感谢点赞支持');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('data-on') === 'true';
+      btn.setAttribute('data-on', on ? 'false' : 'true');
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '收藏' : '已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏夹');
+    });
+  });
+
+  // 评论展开
+  document.querySelectorAll('[data-comment]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var box = btn.closest('.post').querySelector('.comment-box');
+      var opened = box.classList.toggle('open');
+      btn.setAttribute('aria-expanded', opened ? 'true' : 'false');
+      btn.textContent = opened ? '收起评论' : '评论';
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch(e){}
+        document.body.removeChild(ta);
+        showToast('链接已复制，可分享给球友');
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，可分享给球友');
+        }).catch(fallback);
+      } else {
+        fallback();
+      }
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var answer = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      answer.classList.toggle('open', !expanded);
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
